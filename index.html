@@ -280,7 +280,7 @@ function home() {
         TRACKS.map(function (t) {
             var n = BANK.filter(function (q) { return (GAME[q.id] || q.kind === 'tf') && trackOf(q.sec) === t.id; }).length;
             return '<button class="qz-card is-full game" data-act="game" data-track="' + t.id + '"><span class="qz-card-t">ضيع وقت — ' + t.name + '</span>' +
-                '<span class="qz-card-d">' + ar(n) + ' سؤال ' + t.name + ' بس، مفيش خلط — نفس اللعبة والمستويات</span></button>';
+                '<span class="qz-card-d">' + ar(n) + ' سؤال ' + t.name + ' ،  </span></button>';
         }).join('') +
         '</div>';
     if (run && run.idx < run.order.length) {
