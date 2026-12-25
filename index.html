@@ -479,7 +479,7 @@ function results() {
 function render() {
     var app = document.getElementById('app');
     var body = view === 'quiz' ? quiz() : view === 'results' ? results() : view === 'game' ? gameView() : view === 'gameover' ? gameOver() : view === 'lesson' ? lessonView() : home();
-    app.innerHTML = body + '<p class="foot">اتعمل لحسن · ' + ar(BANK.length) + ' سؤال</p>';
+    app.innerHTML = body + '<p class="foot">بالتوفيق · ' + ar(BANK.length) + ' سؤال</p>';
     var ginp = document.getElementById('ginp');
     if (ginp) {
         ginp.addEventListener('input', function () { gdraft = ginp.value; });
